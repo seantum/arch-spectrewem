@@ -30,6 +30,14 @@ This script prepares your user environment and configures keybindings:
 * **Hotkey Assignment:** Automatically appends a custom rule to your `spectrwm.conf` mapping **`Super + Shift + c`** (`MOD+Shift+c`) to instantly open your `spectrwm.conf` inside an Alacritty terminal using `nano`.
 * **Session Initialization:** Generates a `~/.xinitrc` file configured to execute `exec spectrwm` upon running `startx`.
 
+### 3. `03-packages.sh`
+This script replicates the out-of-the-box user experience of classic Manjaro community editions (such as i3 and Awesome) by providing essential desktop utilities, application launchers, and aesthetic enhancements:
+* **Application Launchers:** `rofi` (modern, highly customizable application launcher and window switcher) and `dmenu` (lightweight fallback menu).
+* **Compositor:** `picom` for window transparency, fading effects, and eliminating screen tearing.
+* **Wallpaper Management:** `feh` and `nitrogen` for setting and managing desktop backgrounds.
+* **Display & Network Tools:** `arandr` (GUI for XRandR multi-monitor management) and `nm-connection-editor` (NetworkManager GUI applet).
+* **Media & Assets:** Automatically creates a `~/Pictures/Wallpapers` directory and sets a clean default background.
+  
 ---
 
 ## Usage
