@@ -38,6 +38,12 @@ This script replicates the out-of-the-box user experience of classic Manjaro com
 * **Display & Network Tools:** `arandr` (GUI for XRandR multi-monitor management) and `nm-connection-editor` (NetworkManager GUI applet).
 * **Media & Assets:** Automatically creates a `~/Pictures/Wallpapers` directory and sets a clean default background.
   
+### 4. `04-autostart-and-defaults.sh`
+Connects all installed components so the environment works seamlessly out of the box upon login:
+* **Primary Modifier Key:** Switches Spectrwm's default `Mod1` (`Alt`) key to `Mod4` (`Super` / Windows key).
+* **Default Applications:** Overrides Spectrwm's defaults to launch **Alacritty** (`Super + Enter`), **Rofi** (`Super + d`), and **dmenu** (`Super + Shift + d`).
+* **Persistent Autostart (`.xinitrc`):** Configures the keyboard layout (`de`), starts `picom` in the background, restores your desktop wallpaper via `feh` on every login, and launches `spectrwm`.
+
 ---
 
 ## Usage
